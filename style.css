@@ -103,6 +103,33 @@ button {
 
     gap: 30px;
 }
+.instagram-cabecalho {
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 42px;
+
+    color: #072d63;
+    font-size: 24px;
+    text-decoration: none;
+
+    border: 1px solid rgba(7, 45, 99, 0.15);
+    border-radius: 50%;
+
+    transition: 0.3s ease;
+}
+
+.instagram-cabecalho:hover {
+    color: #fff;
+    background: #072d63;
+    border-color: #072d63;
+
+    transform: translateY(-2px);
+}
 
 
 /* =========================
@@ -1581,6 +1608,55 @@ button {
         min-height: 56px;
 
         margin-top: 10px;
+    }
+
+}
+.resultado-item {
+    width: 100%;
+    height: auto;
+
+    border-radius: 20px;
+    overflow: hidden;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.resultado-item img {
+    width: 100%;
+    height: auto;
+
+    object-fit: contain;
+    display: block;
+
+}
+.resultado-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: var(--container);
+}
+
+@media (min-width: 769px) {
+
+    .grade-resultados {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 28px;
+        align-items: start;
+    }
+
+    .resultado-item {
+        width: 100%;
+        height: auto !important;
+        overflow: visible !important;
+    }
+
+    .resultado-item img {
+        width: 100%;
+        height: auto !important;
+        max-height: none !important;
+        object-fit: contain !important;
+        display: block;
     }
 
 }
